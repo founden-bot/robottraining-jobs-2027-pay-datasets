@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-egocentric-video-data-pay",
+  "title": "2027 Physical-AI & Egocentric Video Data Collection Pay Guide",
+  "subtitle": "Verified hourly and per-project pay for filming household chores, wearable camera tasks, and first-person human demonstrations across 131 live postings.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Embodied-AI foundation models require millions of hours of first-person (egocentric) video showing real hands folding laundry, cooking, cleaning, using tools, and navigating workspaces. Across 131 open postings on 2026-12-12, egocentric video capture pays $6-$30/hr globally (median $11/hr), with specialized 360-degree Insta360 X-series capture and US skilled-trades recording paying $10-$30/hr.",
+  "kpis": [
+    {
+      "value": "$11/hr",
+      "label": "Posted hourly median"
+    },
+    {
+      "value": "$6-$30/hr",
+      "label": "Typical global pay range"
+    },
+    {
+      "value": "131",
+      "label": "Open egocentric roles"
+    },
+    {
+      "value": "7",
+      "label": "Programs stating rates"
+    }
+  ],
+  "columns": [
+    "Program / Track",
+    "Advertised Rate",
+    "Geography",
+    "Gear Needed",
+    "Payout Cadence"
+  ],
+  "rows": [
+    [
+      "micro1 Video Data Collector (Insta360 X5/X6)",
+      "$15-$30/hr",
+      "Global / Americas",
+      "Insta360 X-series or phone",
+      "Biweekly / Direct"
+    ],
+    [
+      "Contracted AI Workplace Recording (US)",
+      "$10-$16/hr take-home",
+      "United States",
+      "iPhone 12-18 / Pixel / Galaxy + head strap",
+      "Net 7 on approval"
+    ],
+    [
+      "Hashlist Screen & 3D Workflow Recording",
+      "$20-$55/hr",
+      "Global (qualified)",
+      "Desktop / 3D / CAD tools",
+      "Per approved task"
+    ],
+    [
+      "Terac Paid Operator & Video Interviews",
+      "$25-$60/session",
+      "US / Global",
+      "Webcam / microphone",
+      "Upon completion"
+    ],
+    [
+      "Smartphone Chore & Home Video Capture",
+      "$6-$18/hr",
+      "Global / LATAM / EU",
+      "Modern smartphone + mount",
+      "Per approved hour"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Apply to Get Paid to Film Chores & Home Tasks",
+      "url": "https://robottraining.jobs/get-paid-to-film-chores"
+    },
+    {
+      "label": "Browse all 131 Egocentric & Wearable Capture roles",
+      "url": "https://robottraining.jobs/roles/egocentric-wearable"
+    },
+    {
+      "label": "Get Paid to Train AI by Teaching Robots (Full Guide)",
+      "url": "https://robottraining.jobs/get-paid-to-train-ai"
+    },
+    {
+      "label": "What Robot Training Data Costs (50 Verified Prices)",
+      "url": "https://robottraining.jobs/research/robot-training-data-prices"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
