@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-robot-fleet-operations-salary",
+  "title": "2027 Robot Fleet Operations, Warehouse AMR & Field Service Technician Salary Index",
+  "subtitle": "Live pay benchmarks across 263 open robot fleet operations roles at 21 employers, covering warehouse AMRs, hospital couriers, and field commissioning technicians.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Robot Fleet Operations is the second-largest category on RobotTraining.jobs with 263 open postings across 21 rate-posting employers on 2026-12-12. Fleet technicians keep autonomous mobile robots (AMRs), fulfillment pickers, cleaning scrubbers, and security robots running on live customer floors, earning a median of $25/hr and up to $45/hr for traveling commissioning specialists.",
+  "kpis": [
+    {
+      "value": "$25/hr",
+      "label": "Posted hourly median"
+    },
+    {
+      "value": "$20-$45/hr",
+      "label": "Typical US hourly band"
+    },
+    {
+      "value": "263",
+      "label": "Live open fleet roles"
+    },
+    {
+      "value": "21",
+      "label": "Employers stating rates"
+    }
+  ],
+  "columns": [
+    "Position",
+    "Typical Hourly (USD)",
+    "Travel",
+    "Core Skills",
+    "Entry Path"
+  ],
+  "rows": [
+    [
+      "Warehouse AMR Floor Technician",
+      "$22-$32/hr",
+      "0-10%",
+      "Battery swaps, sensor wipe, LiDAR reset",
+      "Warehouse / tech support"
+    ],
+    [
+      "Robotics Field Service Technician",
+      "$28-$45/hr",
+      "25-75%",
+      "PLC/electrical diagnostics, Linux logs",
+      "HVAC / auto / military tech"
+    ],
+    [
+      "Autonomous Fleet Depot Coordinator",
+      "$20-$30/hr",
+      "0%",
+      "Calibration, pre-shift QA, dispatch",
+      "Fleet / logistics ops"
+    ],
+    [
+      "Robotic Cell Commissioning Tech",
+      "$32-$46/hr",
+      "50%+",
+      "End-of-arm tooling, safety cages, IO test",
+      "Industrial maintenance"
+    ],
+    [
+      "Hospital / Hospitality Robot Support",
+      "$21-$31/hr",
+      "10-25%",
+      "Wi-Fi mapping, elevator integration",
+      "IT field support"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Browse all 263 Robot Fleet Operations jobs",
+      "url": "https://robottraining.jobs/roles/fleet-ops"
+    },
+    {
+      "label": "Salaries by Job Title (US Employer & State Medians)",
+      "url": "https://robottraining.jobs/salaries"
+    },
+    {
+      "label": "Compare all 170 Robotics Employers",
+      "url": "https://robottraining.jobs/platforms"
+    },
+    {
+      "label": "Sponsor your Field Tech Roles on RobotTraining.jobs",
+      "url": "https://robottraining.jobs/partners/sponsored-roles"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
