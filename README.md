@@ -1,2 +1,32 @@
-# robottraining-jobs-2027-pay-datasets
-2027 Robotics Teleoperation, Physical-AI Data Collection &amp; US Workplace Recording Pay Benchmarks (CC BY 4.0) by RobotTraining.jobs
+# 2027 Robotics Teleoperation, Physical-AI Data Collection & Trades-Recording Pay Datasets
+
+Open-access 2027 compensation benchmarks and structured datasets published by **[RobotTraining.jobs](https://robottraining.jobs/)** (O-mega Enterprise, Inc.) under **CC BY 4.0**.
+
+Every hourly pay median and typical range is computed from daily crawls of **136 employer job boards** (**1,159 live hands-on robotics, teleoperation, AV, drone, and physical-AI data postings** across **92 actively hiring employers** as of 2026-12-12).
+
+## Included 2027 Pay Guides & Datasets (12 Editions)
+
+| 2027 Edition (Internet Archive PDF + Dataset) | Lang | Data Files | Live Roles |
+|---|---|---|---|
+| [2027 Robotics Teleoperation & Remote Operator Pay Benchmark (US & EU)](https://archive.org/details/rtj-2027-teleoperation-pay-benchmark) | `EN` | [`rtj-2027-teleoperation-pay-benchmark.csv`](datasets/rtj-2027-teleoperation-pay-benchmark.csv) / [`rtj-2027-teleoperation-pay-benchmark.json`](datasets/rtj-2027-teleoperation-pay-benchmark.json) | [Apply live](https://robottraining.jobs/roles/teleoperation) |
+| [2027 Physical-AI & Egocentric Video Data Collection Pay Guide](https://archive.org/details/rtj-2027-egocentric-video-data-pay) | `EN` | [`rtj-2027-egocentric-video-data-pay.csv`](datasets/rtj-2027-egocentric-video-data-pay.csv) / [`rtj-2027-egocentric-video-data-pay.json`](datasets/rtj-2027-egocentric-video-data-pay.json) | [Apply live](https://robottraining.jobs/get-paid-to-film-chores) |
+| [2027 US Skilled-Trades & Commercial Workplace Video Recording Rate Guide](https://archive.org/details/rtj-2027-us-workplace-recording-rates) | `EN` | [`rtj-2027-us-workplace-recording-rates.csv`](datasets/rtj-2027-us-workplace-recording-rates.csv) / [`rtj-2027-us-workplace-recording-rates.json`](datasets/rtj-2027-us-workplace-recording-rates.json) | [Apply live](https://robottraining.jobs/workplace-recording) |
+| [2027 Robot Demonstration & Motion-Capture Data Collection Pay Index](https://archive.org/details/rtj-2027-demonstration-collection-pay) | `EN` | [`rtj-2027-demonstration-collection-pay.csv`](datasets/rtj-2027-demonstration-collection-pay.csv) / [`rtj-2027-demonstration-collection-pay.json`](datasets/rtj-2027-demonstration-collection-pay.json) | [Apply live](https://robottraining.jobs/roles/demonstration-collection) |
+| [2027 Embodied-AI Video, LiDAR & Multimodal Data Annotation Pay Report](https://archive.org/details/rtj-2027-embodied-ai-annotation-pay) | `EN` | [`rtj-2027-embodied-ai-annotation-pay.csv`](datasets/rtj-2027-embodied-ai-annotation-pay.csv) / [`rtj-2027-embodied-ai-annotation-pay.json`](datasets/rtj-2027-embodied-ai-annotation-pay.json) | [Apply live](https://robottraining.jobs/roles/embodied-annotation) |
+| [2027 Robotaxi, Autonomous Trucking & Delivery Remote-Assistance Pay Dataset](https://archive.org/details/rtj-2027-robotaxi-remote-assistance-pay) | `EN` | [`rtj-2027-robotaxi-remote-assistance-pay.csv`](datasets/rtj-2027-robotaxi-remote-assistance-pay.csv) / [`rtj-2027-robotaxi-remote-assistance-pay.json`](datasets/rtj-2027-robotaxi-remote-assistance-pay.json) | [Apply live](https://robottraining.jobs/roles/av-drone-operator) |
+| [2027 Robot Fleet Operations, Warehouse AMR & Field Service Technician Salary Index](https://archive.org/details/rtj-2027-robot-fleet-operations-salary) | `EN` | [`rtj-2027-robot-fleet-operations-salary.csv`](datasets/rtj-2027-robot-fleet-operations-salary.csv) / [`rtj-2027-robot-fleet-operations-salary.json`](datasets/rtj-2027-robot-fleet-operations-salary.json) | [Apply live](https://robottraining.jobs/roles/fleet-ops) |
+| [2027 Humanoid Robot Deployments, Data-Collection Labs & Operator Hiring Index](https://archive.org/details/rtj-2027-humanoid-operator-hiring-index) | `EN` | [`rtj-2027-humanoid-operator-hiring-index.csv`](datasets/rtj-2027-humanoid-operator-hiring-index.csv) / [`rtj-2027-humanoid-operator-hiring-index.json`](datasets/rtj-2027-humanoid-operator-hiring-index.json) | [Apply live](https://robottraining.jobs/research/humanoid-robot-deployments) |
+| [2027 Commercial Drone Pilot (Part 107), BVLOS & Unmanned Systems Operator Pay Guide](https://archive.org/details/rtj-2027-drone-pilot-flight-test-pay) | `EN` | [`rtj-2027-drone-pilot-flight-test-pay.csv`](datasets/rtj-2027-drone-pilot-flight-test-pay.csv) / [`rtj-2027-drone-pilot-flight-test-pay.json`](datasets/rtj-2027-drone-pilot-flight-test-pay.json) | [Apply live](https://robottraining.jobs/roles/av-drone-operator) |
+| [2027 Robot Training Data Market Pricing & Vendor Directory (Buyer Prices vs. Recorder Pay)](https://archive.org/details/rtj-2027-robotics-data-buyers-pricing) | `EN` | [`rtj-2027-robotics-data-buyers-pricing.csv`](datasets/rtj-2027-robotics-data-buyers-pricing.csv) / [`rtj-2027-robotics-data-buyers-pricing.json`](datasets/rtj-2027-robotics-data-buyers-pricing.json) | [Apply live](https://robottraining.jobs/research/robot-training-data-prices) |
+| [Guía Salarial 2027: Trabajos Remotos Grabando Tareas y Entrenando Robots](https://archive.org/details/rtj-2027-guia-salarial-robots-es) | `ES` | [`rtj-2027-guia-salarial-robots-es.csv`](datasets/rtj-2027-guia-salarial-robots-es.csv) / [`rtj-2027-guia-salarial-robots-es.json`](datasets/rtj-2027-guia-salarial-robots-es.json) | [Apply live](https://robottraining.jobs/es/ganar-dinero-grabando-tareas) |
+| [Guia Salarial 2027: Ganhe Dinheiro Gravando Tarefas e Treinando Robôs no Brasil](https://archive.org/details/rtj-2027-guia-salarial-robos-pt) | `PT` | [`rtj-2027-guia-salarial-robos-pt.csv`](datasets/rtj-2027-guia-salarial-robos-pt.csv) / [`rtj-2027-guia-salarial-robos-pt.json`](datasets/rtj-2027-guia-salarial-robos-pt.json) | [Apply live](https://robottraining.jobs/pt/ganhar-dinheiro-gravando-tarefas) |
+
+## Live Feeds & Source Pages
+- Live open robotics & teleop roles: https://robottraining.jobs/
+- Daily pay dataset (JSON, CC BY 4.0): https://robottraining.jobs/pay.json
+- Daily pay dataset (CSV, CC BY 4.0): https://robottraining.jobs/pay.csv
+- US skilled-trades workplace video recording ($10-$16/hr Net 7): https://robottraining.jobs/workplace-recording
+- Direct employer CPA/CPC feeds & per-hire operator referrals: https://robottraining.jobs/partners/sponsored-roles
+
+## Citation
+RobotTraining.jobs (2026/2027). *2027 Robotics Teleoperation, Physical-AI Data Collection & Workplace Recording Pay Datasets*. O-mega Enterprise, Inc. https://robottraining.jobs/pay
