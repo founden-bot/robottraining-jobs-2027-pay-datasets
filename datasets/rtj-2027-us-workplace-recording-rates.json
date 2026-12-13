@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-us-workplace-recording-rates",
+  "title": "2027 US Skilled-Trades & Commercial Workplace Video Recording Rate Guide",
+  "subtitle": "Exact take-home hourly rates, phone compatibility list, payout terms, and privacy standards for US tradespeople and shop owners recording normal hands-on work.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Through RobotTraining.jobs's US Workplace Recording program (Contracted AI Field Partner Portfolio), US tradespeople, sole proprietors, and small shop crews earn extra hourly income on top of regular customer jobs by wearing a forehead smartphone strap while performing normal hands-on work. Footage trains physical-AI models on real tool manipulation, diagnostics, and assembly.",
+  "kpis": [
+    {
+      "value": "$16.00/hr",
+      "label": "Plumbing, HVAC, Electrical"
+    },
+    {
+      "value": "$12.40/hr",
+      "label": "Auto Repair & Construction"
+    },
+    {
+      "value": "Net 7",
+      "label": "Payout after approval"
+    },
+    {
+      "value": "$0",
+      "label": "Fee to join, no exclusivity"
+    }
+  ],
+  "columns": [
+    "Trade Category",
+    "Take-Home / Hr",
+    "Weekly Cap",
+    "Equipment Required",
+    "Payout Timing"
+  ],
+  "rows": [
+    [
+      "Plumbing, HVAC & Electrical",
+      "$16.00/hr",
+      "No weekly cap",
+      "Compatible phone + forehead head mount",
+      "Net 7 after QA"
+    ],
+    [
+      "Auto Repair, Welding & Machine Shops",
+      "$12.40/hr",
+      "No weekly cap",
+      "Compatible phone + forehead head mount",
+      "Net 7 after QA"
+    ],
+    [
+      "General Construction & Remodeling",
+      "$12.40/hr",
+      "No weekly cap",
+      "Compatible phone + forehead head mount",
+      "Net 7 after QA"
+    ],
+    [
+      "Landscaping & Grounds Maintenance",
+      "$10.80/hr",
+      "No weekly cap",
+      "Compatible phone + forehead head mount",
+      "Net 7 after QA"
+    ],
+    [
+      "Commercial Cleaning & Janitorial",
+      "$10.00/hr",
+      "No weekly cap",
+      "Compatible phone + forehead head mount",
+      "Net 7 after QA"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Enroll your US crew or shop on Workplace Recording",
+      "url": "https://robottraining.jobs/workplace-recording"
+    },
+    {
+      "label": "Compare all Home & Workplace Filming Programs",
+      "url": "https://robottraining.jobs/get-paid-to-film-chores"
+    },
+    {
+      "label": "Browse all 1,159 Open Robot Training Jobs",
+      "url": "https://robottraining.jobs/"
+    },
+    {
+      "label": "Live Pay Calculator by Role and Trade",
+      "url": "https://robottraining.jobs/pay"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
