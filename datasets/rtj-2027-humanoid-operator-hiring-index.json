@@ -1,0 +1,178 @@
+{
+  "identifier": "rtj-2027-humanoid-operator-hiring-index",
+  "title": "2027 Humanoid Robot Deployments, Data-Collection Labs & Operator Hiring Index",
+  "subtitle": "Synthesizing 36 deployed humanoid robot programs, $63.7B in robotics funding, and live hiring across 92 active employers (1,159 roles, ~43 new postings/week).",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Commercial humanoid and general-purpose robot rollouts have created a permanent new labor category: hands-on robot trainers, teleoperators, evaluation technicians, and deployment specialists. RobotTraining.jobs tracks 36 humanoid robot platforms, 170 employers, and 1,159 live open roles refreshed daily, with an average of 43 net-new postings entering the market every week.",
+  "kpis": [
+    {
+      "value": "36",
+      "label": "Humanoid platforms tracked"
+    },
+    {
+      "value": "1,159",
+      "label": "Live open robotics jobs"
+    },
+    {
+      "value": "~43/wk",
+      "label": "Net-new postings/week"
+    },
+    {
+      "value": "$63.7B",
+      "label": "Tracked industry funding"
+    }
+  ],
+  "columns": [
+    "Work Category",
+    "Open Roles",
+    "Share of Board",
+    "Median Pay",
+    "Typical Range"
+  ],
+  "rows": [
+    [
+      "AV & Drone Operators",
+      "550",
+      "47.5%",
+      "$30/hr",
+      "$25-$45/hr"
+    ],
+    [
+      "Robot Fleet Operations",
+      "263",
+      "22.7%",
+      "$25/hr",
+      "$20-$45/hr"
+    ],
+    [
+      "Egocentric & Wearable Capture",
+      "131",
+      "11.3%",
+      "$11/hr",
+      "$6-$30/hr"
+    ],
+    [
+      "Data & Demonstration Collection",
+      "117",
+      "10.1%",
+      "$30/hr",
+      "$20-$45/hr"
+    ],
+    [
+      "Robot Teleoperation",
+      "78",
+      "6.7%",
+      "$30/hr",
+      "$30-$40/hr"
+    ],
+    [
+      "Embodied-AI Data Annotation",
+      "18",
+      "1.6%",
+      "$35/hr",
+      "$30-$75/hr"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Humanoid Robot Shipments & Deployments Research (77 Facts)",
+      "url": "https://robottraining.jobs/research/humanoid-robot-deployments"
+    },
+    {
+      "label": "Funding & Valuations of Robot Training Employers ($63.7B)",
+      "url": "https://robottraining.jobs/research/robot-training-industry-funding"
+    },
+    {
+      "label": "Browse all 1,159 Live Open Roles",
+      "url": "https://robottraining.jobs/"
+    },
+    {
+      "label": "Direct Employer CPA & Per-Hire Hiring Partnerships",
+      "url": "https://robottraining.jobs/partners/sponsored-roles"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
