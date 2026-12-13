@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-teleoperation-pay-benchmark",
+  "title": "2027 Robotics Teleoperation & Remote Operator Pay Benchmark (US & EU)",
+  "subtitle": "Live advertised hourly pay, shift models, and employer hiring data across 78 open teleoperation roles and 10 actively hiring robotics labs, measured daily by RobotTraining.jobs.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Robot teleoperators pilot humanoid hands, mobile manipulators, warehouse pickers, and remote-assisted autonomous vehicles using VR headsets, exoskeleton rigs, leader-follower arms, or multi-camera consoles. Across live job feeds verified on 2026-12-12, teleoperation pays a median of $30/hr (typical range $30-$40/hr), with specialized dual-arm dexterity and industrial remote-assist roles reaching $45-$61/hr.",
+  "kpis": [
+    {
+      "value": "$30/hr",
+      "label": "Advertised median pay"
+    },
+    {
+      "value": "$30-$40/hr",
+      "label": "Typical US hourly band"
+    },
+    {
+      "value": "78",
+      "label": "Live open teleop roles"
+    },
+    {
+      "value": "10",
+      "label": "Employers posting rates"
+    }
+  ],
+  "columns": [
+    "Role Track",
+    "Typical Hourly (USD)",
+    "Median",
+    "Setting",
+    "Primary Hardware"
+  ],
+  "rows": [
+    [
+      "Humanoid VR / Exoskeleton Teleoperator",
+      "$28-$42/hr",
+      "$32/hr",
+      "On-site lab",
+      "VR headset, bimanual rig"
+    ],
+    [
+      "Warehouse / Picking Cell Remote Operator",
+      "$22-$35/hr",
+      "$28/hr",
+      "Remote / Hub",
+      "Multi-cam console, joystick"
+    ],
+    [
+      "Autonomous Vehicle Remote Assist",
+      "$25-$41/hr",
+      "$31/hr",
+      "Ops center",
+      "Low-latency telemetry console"
+    ],
+    [
+      "Bimanual Manipulation Data Collector",
+      "$25-$45/hr",
+      "$30/hr",
+      "On-site lab",
+      "Leader-follower arms, haptic gloves"
+    ],
+    [
+      "Robotics Specialist AI Trainer (Sovrano AI)",
+      "$45-$75/hr",
+      "$61/hr",
+      "Remote",
+      "Simulation & evaluation tooling"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Browse all 78 live Robot Teleoperation jobs",
+      "url": "https://robottraining.jobs/roles/teleoperation"
+    },
+    {
+      "label": "Teleoperation Companies Research & Funding Directory",
+      "url": "https://robottraining.jobs/research/teleoperation-companies"
+    },
+    {
+      "label": "Compare all 170 Robotics Employers side by side",
+      "url": "https://robottraining.jobs/platforms"
+    },
+    {
+      "label": "Highest-Paying Robot Training Platforms (Updated Daily)",
+      "url": "https://robottraining.jobs/highest-paying-platforms"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
