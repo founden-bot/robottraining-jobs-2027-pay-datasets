@@ -1,0 +1,8 @@
+metro,hourly_low_usd,hourly_high_usd,key_employers,work_mix,source_url
+San Francisco Bay Area CA,30,40,HireArt; Transdev; Tesla; Zoox; Wayve,Engineering validation & urban robotaxi,https://robottraining.jobs/robot-jobs/san-francisco-bay-area-ca
+Los Angeles CA,26,34,Transdev; HireArt; Tesla,Commercial robotaxi & highway testing,https://robottraining.jobs/robotaxi-jobs
+Austin TX,23,33,Tesla; Avride; HireArt; Transdev,Robotaxi validation & depot ops,https://robottraining.jobs/robot-jobs/austin-tx
+Las Vegas NV,23,32,Zoox; Motional; Tesla,Hospitality corridor loops & night testing,https://robottraining.jobs/robotaxi-jobs
+Phoenix AZ,22,30,Transdev; Moove; HireArt; Tesla,24/7 commercial depot & rescue ops,https://robottraining.jobs/robot-jobs/phoenix-az
+Dallas / Houston TX,20,31,Avride; Gatik; Aurora; Kodiak,Passenger AV & autonomous freight corridors,https://robottraining.jobs/self-driving-truck-jobs
+Miami FL & Atlanta GA,22,29,Moove; Tesla; Transdev,New commercial launch depots & mapping,https://robottraining.jobs/tesla-robotaxi-jobs
