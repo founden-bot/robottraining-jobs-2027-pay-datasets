@@ -1,0 +1,78 @@
+{
+  "file": "datasets/rtj-2027-humanoid-teleoperation-pay-2027.json",
+  "title": "Humanoid Robot Teleoperation Pay & Hiring Benchmark (2027)",
+  "canonical": "https://robottraining.jobs/guides/humanoid-robot-teleoperation-pay-and-hiring-2027",
+  "summary": {
+    "open_roles": 195,
+    "median_usd_hr": 29,
+    "typical_band_usd_hr": [
+      21,
+      36
+    ],
+    "shift_diff_pct": "10-15%"
+  },
+  "employers": [
+    {
+      "employer": "Figure AI",
+      "pay_usd_hr": [
+        32,
+        35
+      ],
+      "hubs": [
+        "San Jose CA",
+        "Sunnyvale CA"
+      ]
+    },
+    {
+      "employer": "Tesla Optimus",
+      "pay_usd_hr": [
+        25.25,
+        34.5
+      ],
+      "hubs": [
+        "Palo Alto CA",
+        "Fremont CA",
+        "Austin TX"
+      ]
+    },
+    {
+      "employer": "1X Technologies",
+      "pay_usd_hr": [
+        28,
+        36
+      ],
+      "hubs": [
+        "Palo Alto CA",
+        "Sunnyvale CA",
+        "Moss NO"
+      ]
+    },
+    {
+      "employer": "Sunday Robotics",
+      "pay_usd_hr": [
+        30,
+        35
+      ],
+      "hubs": [
+        "Mountain View CA"
+      ]
+    },
+    {
+      "employer": "Collaborative Robotics",
+      "pay_usd_hr": [
+        24,
+        25
+      ],
+      "leads_annual_usd": [
+        135000,
+        150000
+      ],
+      "hubs": [
+        "Santa Clara CA"
+      ]
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "published": "2026-12-13",
+  "publisher": "RobotTraining.jobs"
+}
