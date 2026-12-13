@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-robotics-data-buyers-pricing",
+  "title": "2027 Robot Training Data Market Pricing & Vendor Directory (Buyer Prices vs. Recorder Pay)",
+  "subtitle": "Benchmarking 50 verified public prices (11 buyer per-hour rates and 39 recorder/teleoperator rates) across 73 robotics data vendors and 88 commercial data deals.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Embodied-AI labs face a sharp spread between raw hourly worker pay ($10-$40/hr) and delivered, QA-verified, synchronized multi-camera or teleoperation dataset hours sold by specialist vendors. RobotTraining.jobs maintains a live public directory of 73 robotics data-collection companies, 88 commercial data deals/releases, and 50 sourced price points.",
+  "kpis": [
+    {
+      "value": "73",
+      "label": "Robotics data vendors"
+    },
+    {
+      "value": "50",
+      "label": "Verified public prices"
+    },
+    {
+      "value": "88",
+      "label": "Tracked data deals"
+    },
+    {
+      "value": "57",
+      "label": "Named data buyers"
+    }
+  ],
+  "columns": [
+    "Data Modality",
+    "Worker Pay Band",
+    "Primary Collection Mode",
+    "Key QA Bottleneck",
+    "Demand Trend"
+  ],
+  "rows": [
+    [
+      "Bimanual Teleoperation Episodes",
+      "$28-$42/hr",
+      "On-site VR / leader-follower",
+      "Task success rate, smooth trajectories",
+      "Surging (humanoids)"
+    ],
+    [
+      "First-Person Skilled-Trades Video",
+      "$10-$16/hr (US)",
+      "Forehead smartphone mount",
+      "Lighting, hand-in-frame, privacy blur",
+      "Rapid expansion"
+    ],
+    [
+      "Global Home Chore Video",
+      "$6-$30/hr",
+      "Smartphone / 360 camera",
+      "Task diversity, camera stability",
+      "High volume"
+    ],
+    [
+      "3D LiDAR & Multi-Cam AV Annotation",
+      "$25-$45/hr",
+      "Remote tooling + QA",
+      "Sub-decimeter cuboid accuracy",
+      "Steady enterprise"
+    ],
+    [
+      "Robotics Specialist Eval / RLHF",
+      "$35-$75/hr",
+      "Remote domain experts",
+      "Control theory & failure-mode depth",
+      "Highest margin"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "What Robot Training Data Costs (50 Sourced Prices)",
+      "url": "https://robottraining.jobs/research/robot-training-data-prices"
+    },
+    {
+      "label": "73 Robotics Data Collection Vendors Directory (175 Facts)",
+      "url": "https://robottraining.jobs/research/robot-training-data-vendors"
+    },
+    {
+      "label": "88 Robot Training Data Deals & Dataset Releases",
+      "url": "https://robottraining.jobs/research/robot-training-data-deals"
+    },
+    {
+      "label": "Recruit Operators & Recorders via Direct CPA Feeds",
+      "url": "https://robottraining.jobs/partners/sponsored-roles"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
