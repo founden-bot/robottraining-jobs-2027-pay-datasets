@@ -1,0 +1,5 @@
+tier,typical_titles,hourly_low_usd,hourly_high_usd,annual_est_low_usd,annual_est_high_usd,key_skills,source_url
+Tier 1: Floor Fleet Operator,Robot Operator; Pod/AMR Handler; Floor Monitor,21,27,43700,56200,LOTO safety; tablet UI; jam clearing,https://robottraining.jobs/roles/fleet-ops
+Tier 2: Site Robotics Technician,Robotics Tech I/II; Controls Tech; RME Tech,28,38,58200,79000,Multimeter; 24V/480V safety; mechanical repair; Linux,https://robottraining.jobs/roles/fleet-ops
+Tier 3: Controls & PLC Specialist,Senior RME Tech; Controls Systems Lead,38,48,79000,99800,Allen-Bradley/Siemens PLC ladder logic; vision calibration,https://robottraining.jobs/guides/warehouse-robotics-technician-vs-fleet-operator-pay
+Tier 4: Field Service / Deployment Lead,Robotics Deployment Lead; FSE,46,72,95000,150000,ROS 2; Linux; customer site commissioning,https://robottraining.jobs/guides/robotics-field-service-and-deployment-technician-pay
