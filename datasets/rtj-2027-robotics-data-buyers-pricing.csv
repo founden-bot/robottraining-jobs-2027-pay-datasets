@@ -1,0 +1,6 @@
+Data Modality,Worker Pay Band,Primary Collection Mode,Key QA Bottleneck,Demand Trend,source_url,measured_on
+Bimanual Teleoperation Episodes,$28-$42/hr,On-site VR / leader-follower,"Task success rate, smooth trajectories",Surging (humanoids),https://robottraining.jobs/research/robot-training-data-prices,2026-12-12
+First-Person Skilled-Trades Video,$10-$16/hr (US),Forehead smartphone mount,"Lighting, hand-in-frame, privacy blur",Rapid expansion,https://robottraining.jobs/research/robot-training-data-prices,2026-12-12
+Global Home Chore Video,$6-$30/hr,Smartphone / 360 camera,"Task diversity, camera stability",High volume,https://robottraining.jobs/research/robot-training-data-prices,2026-12-12
+3D LiDAR & Multi-Cam AV Annotation,$25-$45/hr,Remote tooling + QA,Sub-decimeter cuboid accuracy,Steady enterprise,https://robottraining.jobs/research/robot-training-data-prices,2026-12-12
+Robotics Specialist Eval / RLHF,$35-$75/hr,Remote domain experts,Control theory & failure-mode depth,Highest margin,https://robottraining.jobs/research/robot-training-data-prices,2026-12-12
