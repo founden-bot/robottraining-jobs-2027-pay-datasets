@@ -1,0 +1,122 @@
+{
+  "file": "datasets/rtj-2027-robotics-vs-remote-ai-pay-2027.json",
+  "title": "Physical Robotics Operator Pay vs. Remote AI Training Benchmarks (2027)",
+  "canonical": "https://robottraining.jobs/guides/robotics-operator-pay-vs-remote-ai-training-2027",
+  "disclosure": "Remote AI pay benchmarks sourced from AITraining.jobs (https://aitraining.jobs/pay.json), a companion market tracker operated by the same team as RobotTraining.jobs.",
+  "snapshot_date": "2026-12-13",
+  "benchmarks": [
+    {
+      "track": "Physical Robotics",
+      "category": "Class A Autonomous Trucking",
+      "median_usd_hr": 35,
+      "band_usd_hr": [
+        31,
+        39
+      ],
+      "type": "W-2"
+    },
+    {
+      "track": "Physical Robotics",
+      "category": "Part 107 Drone Delivery",
+      "median_usd_hr": 35,
+      "band_usd_hr": [
+        22,
+        40
+      ],
+      "type": "W-2"
+    },
+    {
+      "track": "Physical Robotics",
+      "category": "Humanoid Teleoperation",
+      "median_usd_hr": 29,
+      "band_usd_hr": [
+        21,
+        36
+      ],
+      "type": "W-2"
+    },
+    {
+      "track": "Physical Robotics",
+      "category": "AV Safety Operator",
+      "median_usd_hr": 30,
+      "band_usd_hr": [
+        20,
+        40
+      ],
+      "type": "W-2"
+    },
+    {
+      "track": "Remote AI (AITraining.jobs)",
+      "category": "Red-Teaming",
+      "median_usd_hr": 85,
+      "band_usd_hr": [
+        45,
+        150
+      ],
+      "type": "1099"
+    },
+    {
+      "track": "Remote AI (AITraining.jobs)",
+      "category": "Domain Expert",
+      "median_usd_hr": 80,
+      "band_usd_hr": [
+        55,
+        170
+      ],
+      "type": "1099"
+    },
+    {
+      "track": "Remote AI (AITraining.jobs)",
+      "category": "Coding & Software Eval",
+      "median_usd_hr": 70,
+      "band_usd_hr": [
+        35,
+        140
+      ],
+      "type": "1099"
+    },
+    {
+      "track": "Remote AI (AITraining.jobs)",
+      "category": "Agentic Tasks & RL Env",
+      "median_usd_hr": 65,
+      "band_usd_hr": [
+        50,
+        125
+      ],
+      "type": "1099"
+    },
+    {
+      "track": "Remote AI (AITraining.jobs)",
+      "category": "General RLHF",
+      "median_usd_hr": 45,
+      "band_usd_hr": [
+        25,
+        120
+      ],
+      "type": "1099"
+    },
+    {
+      "track": "Remote AI (AITraining.jobs)",
+      "category": "Data Annotation & Labeling",
+      "median_usd_hr": 30,
+      "band_usd_hr": [
+        16,
+        100
+      ],
+      "type": "1099"
+    },
+    {
+      "track": "Remote AI (AITraining.jobs)",
+      "category": "Remote Robotics Data",
+      "median_usd_hr": 14,
+      "band_usd_hr": [
+        11,
+        40
+      ],
+      "type": "1099"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "published": "2026-12-13",
+  "publisher": "RobotTraining.jobs"
+}
