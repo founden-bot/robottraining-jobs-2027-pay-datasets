@@ -1,0 +1,107 @@
+{
+  "file": "datasets/rtj-2027-av-safety-operator-pay-by-city-2027.json",
+  "title": "AV Safety Operator & Robotaxi Pay Index by US City (2027)",
+  "canonical": "https://robottraining.jobs/guides/autonomous-vehicle-safety-operator-pay-by-city-2027",
+  "summary": {
+    "open_av_drone_roles": 545,
+    "median_usd_hr": 30,
+    "typical_band_usd_hr": [
+      20,
+      40
+    ]
+  },
+  "cities": [
+    {
+      "metro": "San Francisco Bay Area CA",
+      "pay_usd_hr": [
+        30,
+        40
+      ],
+      "employers": [
+        "HireArt",
+        "Transdev",
+        "Tesla",
+        "Zoox",
+        "Wayve"
+      ]
+    },
+    {
+      "metro": "Los Angeles CA",
+      "pay_usd_hr": [
+        26,
+        34
+      ],
+      "employers": [
+        "Transdev",
+        "HireArt",
+        "Tesla"
+      ]
+    },
+    {
+      "metro": "Austin TX",
+      "pay_usd_hr": [
+        23,
+        33
+      ],
+      "employers": [
+        "Tesla",
+        "Avride",
+        "HireArt",
+        "Transdev"
+      ]
+    },
+    {
+      "metro": "Las Vegas NV",
+      "pay_usd_hr": [
+        23,
+        32
+      ],
+      "employers": [
+        "Zoox",
+        "Motional",
+        "Tesla"
+      ]
+    },
+    {
+      "metro": "Phoenix AZ",
+      "pay_usd_hr": [
+        22,
+        30
+      ],
+      "employers": [
+        "Transdev",
+        "Moove",
+        "HireArt",
+        "Tesla"
+      ]
+    },
+    {
+      "metro": "Dallas / Houston TX",
+      "pay_usd_hr": [
+        20,
+        31
+      ],
+      "employers": [
+        "Avride",
+        "Gatik",
+        "Aurora",
+        "Kodiak"
+      ]
+    },
+    {
+      "metro": "Miami FL & Atlanta GA",
+      "pay_usd_hr": [
+        22,
+        29
+      ],
+      "employers": [
+        "Moove",
+        "Tesla",
+        "Transdev"
+      ]
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "published": "2026-12-13",
+  "publisher": "RobotTraining.jobs"
+}
