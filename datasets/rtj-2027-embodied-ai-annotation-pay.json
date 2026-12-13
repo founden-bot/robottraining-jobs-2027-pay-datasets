@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-embodied-ai-annotation-pay",
+  "title": "2027 Embodied-AI Video, LiDAR & Multimodal Data Annotation Pay Report",
+  "subtitle": "The highest-paying remote segment in robot training: $35/hr median, $30-$75/hr typical band, and specialist rates up to $125/hr.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Embodied-AI Data Annotation is the highest-paid remote category on RobotTraining.jobs, with a median posted rate of $35/hr and a typical range of $30-$75/hr (reaching $125/hr for robotics engineers and embedded-firmware evaluators). Work includes 3D LiDAR point-cloud segmentation, robot failure-mode grading, trajectory preference ranking, and CAD/simulation QA.",
+  "kpis": [
+    {
+      "value": "$35/hr",
+      "label": "Posted hourly median"
+    },
+    {
+      "value": "$30-$75/hr",
+      "label": "Typical hourly range"
+    },
+    {
+      "value": "$61/hr",
+      "label": "Top payer (Sovrano AI)"
+    },
+    {
+      "value": "18",
+      "label": "Live specialist roles"
+    }
+  ],
+  "columns": [
+    "Specialization",
+    "Typical Hourly (USD)",
+    "Work Mode",
+    "Core Deliverable",
+    "Active Payers"
+  ],
+  "rows": [
+    [
+      "Robotics & Controls AI Evaluator",
+      "$45-$75/hr",
+      "Remote",
+      "Policy grading, kinematics & ROS review",
+      "Sovrano AI, micro1"
+    ],
+    [
+      "3D LiDAR & Point-Cloud Segmentation",
+      "$28-$45/hr",
+      "Remote / Hybrid",
+      "3D cuboid tracking, sensor fusion QA",
+      "AV & perception vendors"
+    ],
+    [
+      "Embedded Firmware & PLC Eval Tasks",
+      "$35-$65/hr",
+      "Remote",
+      "Hardware/sensor rubric authoring",
+      "Hashlist, micro1"
+    ],
+    [
+      "Video Action & Manipulation Labeling",
+      "$20-$38/hr",
+      "Remote",
+      "Grasp phase tagging, failure detection",
+      "micro1, SuperAnnotate"
+    ],
+    [
+      "Fleet Safety / Dashcam Event Reviewer",
+      "$18-$32/hr",
+      "Remote",
+      "Edge-case incident classification",
+      "micro1, AV fleets"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Browse Embodied-AI Data Annotation openings",
+      "url": "https://robottraining.jobs/roles/embodied-annotation"
+    },
+    {
+      "label": "Highest-Paying Robotics Employers Ranked Daily",
+      "url": "https://robottraining.jobs/highest-paying-platforms"
+    },
+    {
+      "label": "Get Paid to Train AI by Teaching Robots",
+      "url": "https://robottraining.jobs/get-paid-to-train-ai"
+    },
+    {
+      "label": "Live Pay JSON & CSV Open Dataset (CC BY 4.0)",
+      "url": "https://robottraining.jobs/pay"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
