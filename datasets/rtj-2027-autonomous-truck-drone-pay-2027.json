@@ -1,0 +1,71 @@
+{
+  "file": "datasets/rtj-2027-autonomous-truck-drone-pay-2027.json",
+  "title": "Autonomous Freight CDL & FAA Part 107 Drone Operator Pay (2027)",
+  "canonical": "https://robottraining.jobs/guides/self-driving-truck-safety-driver-pay-and-cdl-guide",
+  "employers": [
+    {
+      "employer": "Kodiak AI",
+      "segment": "Class 8 Autonomous Freight",
+      "pay_usd_hr": [
+        34,
+        39
+      ]
+    },
+    {
+      "employer": "Aurora Innovation",
+      "segment": "Class 8 Autonomous Freight",
+      "pay_usd_hr": [
+        31,
+        38.5
+      ]
+    },
+    {
+      "employer": "Torc Robotics",
+      "segment": "Class 8 Autonomous Freight",
+      "annual_usd": [
+        87700,
+        105200
+      ]
+    },
+    {
+      "employer": "Gatik",
+      "segment": "Middle-Mile Box Truck",
+      "pay_usd_hr": [
+        26,
+        31
+      ]
+    },
+    {
+      "employer": "Amazon Prime Air",
+      "segment": "FAA Part 107 Drone Delivery",
+      "pay_usd_hr": [
+        35,
+        35
+      ],
+      "open_roles": 62
+    },
+    {
+      "employer": "Zipline",
+      "segment": "Autonomous Drone Delivery",
+      "pay_usd_hr": [
+        22,
+        40
+      ]
+    },
+    {
+      "employer": "Anduril Industries",
+      "segment": "Defense Autonomous UAS",
+      "pay_usd_hr": [
+        48,
+        65
+      ],
+      "leads_annual_usd": [
+        132000,
+        175000
+      ]
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "published": "2026-12-13",
+  "publisher": "RobotTraining.jobs"
+}
