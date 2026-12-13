@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-robotaxi-remote-assistance-pay",
+  "title": "2027 Robotaxi, Autonomous Trucking & Delivery Remote-Assistance Pay Dataset",
+  "subtitle": "Hourly pay, staffing ratios, and 550 live AV & drone operator openings across 22 employers including Zoox ($41/hr), Kodiak AI ($35/hr), and ADAS test fleets.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Autonomous Vehicle & Drone Operations is the largest hiring category in physical AI, accounting for 550 of 1,159 live roles (47.5% of the entire market) on 2026-12-12. Typical pay spans $25-$45/hr with a $30/hr median, spanning in-vehicle safety drivers, ADAS validation test drivers, remote fleet assistance specialists, and depot launch technicians.",
+  "kpis": [
+    {
+      "value": "$30/hr",
+      "label": "AV & Drone median pay"
+    },
+    {
+      "value": "550",
+      "label": "Live open AV/drone roles"
+    },
+    {
+      "value": "$41/hr",
+      "label": "Zoox median posted rate"
+    },
+    {
+      "value": "22",
+      "label": "Hiring fleets with rates"
+    }
+  ],
+  "columns": [
+    "Role",
+    "Typical Pay (USD)",
+    "License / Requirement",
+    "Hub Cities",
+    "Shift Pattern"
+  ],
+  "rows": [
+    [
+      "Robotaxi Safety & Test Driver",
+      "$26-$42/hr",
+      "Clean driving record, 3+ yrs",
+      "SF, Phoenix, Austin, Las Vegas, LA",
+      "Day / night 8-10 hr"
+    ],
+    [
+      "Remote Fleet Assistance Operator",
+      "$24-$38/hr",
+      "Operations center training",
+      "Phoenix, Austin, Detroit, EU hubs",
+      "24/7 rotating shifts"
+    ],
+    [
+      "Autonomous Trucking Test Operator",
+      "$30-$45/hr",
+      "CDL-A preferred",
+      "Dallas-Fort Worth, Houston, Pittsburgh",
+      "Highway test corridors"
+    ],
+    [
+      "ADAS Data-Collection Test Driver",
+      "$20-$30/hr",
+      "Valid driver license",
+      "US multi-city & EU corridors",
+      "Flexible / full-time"
+    ],
+    [
+      "Autonomous Delivery Robot Monitor",
+      "$18-$28/hr",
+      "No CDL required",
+      "US college towns & urban hubs",
+      "Part-time / full-time"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Browse all 550 AV & Drone Operator jobs",
+      "url": "https://robottraining.jobs/roles/av-drone-operator"
+    },
+    {
+      "label": "Robotaxi Remote Assistance Workforce Research (63 Facts)",
+      "url": "https://robottraining.jobs/research/robotaxi-remote-assistance-workforce"
+    },
+    {
+      "label": "ADAS Test Driver Open Role & Pay Breakdown",
+      "url": "https://robottraining.jobs/jobs/tsmg/adas-test-driver"
+    },
+    {
+      "label": "Robot Operator Legal & Safety Rules Tracker",
+      "url": "https://robottraining.jobs/research/robot-training-work-legal-tracker"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
