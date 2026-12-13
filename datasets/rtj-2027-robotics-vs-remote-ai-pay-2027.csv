@@ -1,0 +1,13 @@
+track,category,median_usd_hr,typical_low_usd_hr,typical_high_usd_hr,employment_model,source_url
+Physical Robotics (RobotTraining.jobs),Autonomous Trucking (Class A CDL),35,31,39,W-2 full-time + OT,https://robottraining.jobs/self-driving-truck-jobs
+Physical Robotics (RobotTraining.jobs),FAA Part 107 Drone Delivery,35,22,40,W-2 full-time,https://robottraining.jobs/drone-delivery-jobs
+Physical Robotics (RobotTraining.jobs),Humanoid Teleoperation,29,21,36,W-2 full-time + equity,https://robottraining.jobs/roles/teleoperation
+Physical Robotics (RobotTraining.jobs),AV Safety Operator (Passenger),30,20,40,W-2 full-time,https://robottraining.jobs/robotaxi-jobs
+Physical Robotics (RobotTraining.jobs),Warehouse Fleet Operator,25,21,27,W-2 full-time + OT,https://robottraining.jobs/roles/fleet-ops
+"Remote AI (AITraining.jobs, same team)",Red-Teaming & Safety Eval,85,45,150,1099 / contract,https://aitraining.jobs/pay
+"Remote AI (AITraining.jobs, same team)",Domain Expert (Law/Med/Finance),80,55,170,1099 / contract,https://aitraining.jobs/pay
+"Remote AI (AITraining.jobs, same team)",Coding & Software Evaluation,70,35,140,1099 / contract,https://aitraining.jobs/roles/coding
+"Remote AI (AITraining.jobs, same team)",Agentic Tasks & RL Environments,65,50,125,1099 / contract,https://aitraining.jobs/pay
+"Remote AI (AITraining.jobs, same team)",General RLHF & Evaluation,45,25,120,1099 / contract,https://aitraining.jobs/pay
+"Remote AI (AITraining.jobs, same team)",Data Annotation & Labeling,30,16,100,1099 / contract,https://aitraining.jobs/pay
+"Remote AI (AITraining.jobs, same team)",Remote Robotics & Physical-AI Data,14,11,40,1099 / per-task,https://aitraining.jobs/roles/robotics-data
