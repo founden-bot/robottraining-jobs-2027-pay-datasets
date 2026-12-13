@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-demonstration-collection-pay",
+  "title": "2027 Robot Demonstration & Motion-Capture Data Collection Pay Index",
+  "subtitle": "Hourly compensation, lab shift structures, and hiring volumes across 117 active demonstration-collection roles at 10 robotics labs.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Data & Demonstration Collection operators perform physical tasks wearing motion-capture gloves, wrist cameras, or handheld grippers so robot policies learn fine-grained manipulation. Across 117 live postings on 2026-12-12, demonstration collection pays a median of $30/hr (typical range $20-$45/hr), led by Bay Area, Austin, Boston, and Pittsburgh robotics labs.",
+  "kpis": [
+    {
+      "value": "$30/hr",
+      "label": "Posted hourly median"
+    },
+    {
+      "value": "$20-$45/hr",
+      "label": "Typical US lab band"
+    },
+    {
+      "value": "117",
+      "label": "Live open roles"
+    },
+    {
+      "value": "36",
+      "label": "In-house labs tracked"
+    }
+  ],
+  "columns": [
+    "Track",
+    "Pay Range (USD)",
+    "Median",
+    "Work Location",
+    "Typical Shift"
+  ],
+  "rows": [
+    [
+      "Handheld Gripper (UMI) Task Collector",
+      "$22-$36/hr",
+      "$28/hr",
+      "On-site lab",
+      "8-hr day or evening"
+    ],
+    [
+      "Motion-Capture Suit & Glove Operator",
+      "$25-$42/hr",
+      "$32/hr",
+      "On-site studio",
+      "6-8 hr shift"
+    ],
+    [
+      "Kitchen & Domestic Manipulation Collector",
+      "$20-$35/hr",
+      "$27/hr",
+      "Mock home lab",
+      "Full-time or W-2 temp"
+    ],
+    [
+      "Industrial Pick-and-Place Cell Collector",
+      "$24-$40/hr",
+      "$30/hr",
+      "Warehouse lab",
+      "4x10 or 5x8 shifts"
+    ],
+    [
+      "Data Collection Shift Lead / QA Auditor",
+      "$32-$48/hr",
+      "$38/hr",
+      "On-site lab",
+      "Full-time W-2"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Browse all 117 Data & Demonstration Collection jobs",
+      "url": "https://robottraining.jobs/roles/demonstration-collection"
+    },
+    {
+      "label": "How 36 Robotics Labs Collect Their Own Training Data",
+      "url": "https://robottraining.jobs/research/robot-labs-in-house-data-collection"
+    },
+    {
+      "label": "All 1,159 Open Robot Training Jobs",
+      "url": "https://robottraining.jobs/"
+    },
+    {
+      "label": "Pay by Employer and Job Type",
+      "url": "https://robottraining.jobs/pay"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
