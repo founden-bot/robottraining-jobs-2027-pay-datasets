@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-drone-pilot-flight-test-pay",
+  "title": "2027 Commercial Drone Pilot (Part 107), BVLOS & Unmanned Systems Operator Pay Guide",
+  "subtitle": "Hourly pay for FAA Part 107 flight-test pilots, BVLOS delivery operators, and autonomous maritime/surface vessel specialists, led by Saronic ($49/hr median).",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "en",
+  "summary": "Unmanned aerial systems (UAS) delivery, industrial inspection, defense autonomy, and autonomous surface vessels (ASVs) represent the highest-paid field-operator niche in robotics. Advertised rates span $25-$45/hr for Part 107 flight-test pilots and ground-control-station (GCS) operators, rising to $49/hr median at autonomous maritime leader Saronic.",
+  "kpis": [
+    {
+      "value": "$49/hr",
+      "label": "Saronic median posted rate"
+    },
+    {
+      "value": "$25-$45/hr",
+      "label": "Typical UAS operator band"
+    },
+    {
+      "value": "$30/hr",
+      "label": "Category median"
+    },
+    {
+      "value": "550",
+      "label": "Live AV & Drone roles"
+    }
+  ],
+  "columns": [
+    "Operator Role",
+    "Typical Hourly (USD)",
+    "Credential Needed",
+    "Work Environment",
+    "Key Employers"
+  ],
+  "rows": [
+    [
+      "Unmanned Surface Vessel (ASV) Operator",
+      "$38-$55/hr",
+      "Maritime / autonomy ops",
+      "Coastal test ranges",
+      "Saronic, Saildrone"
+    ],
+    [
+      "BVLOS Delivery Drone Flight Operator",
+      "$24-$36/hr",
+      "FAA Part 107 + internal",
+      "Flight ops hub / nest",
+      "Zipline, Wing, DroneUp"
+    ],
+    [
+      "eVTOL & UAS Flight-Test Technician",
+      "$32-$48/hr",
+      "A&P or Part 107 + test",
+      "Airfield / hangar",
+      "Joby, Archer, Beta, Skydio"
+    ],
+    [
+      "Autonomous Inspection Drone Pilot",
+      "$26-$40/hr",
+      "FAA Part 107",
+      "Energy, rail, solar sites",
+      "Percepto, Skydio, Brinc"
+    ],
+    [
+      "Ground Control Station (GCS) Specialist",
+      "$25-$38/hr",
+      "Part 107 / radio ops",
+      "Ops center / range",
+      "Shield AI, Anduril, Tekever"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Browse all 550 AV & Drone Operator jobs",
+      "url": "https://robottraining.jobs/roles/av-drone-operator"
+    },
+    {
+      "label": "Highest-Paying Employers Ranked Daily",
+      "url": "https://robottraining.jobs/highest-paying-platforms"
+    },
+    {
+      "label": "Get Paid to Train AI & Operate Autonomous Systems",
+      "url": "https://robottraining.jobs/get-paid-to-train-ai"
+    },
+    {
+      "label": "Salaries by Job Title (Drone Pilot & Operator)",
+      "url": "https://robottraining.jobs/salaries"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
