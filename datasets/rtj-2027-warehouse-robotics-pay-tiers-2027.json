@@ -1,0 +1,60 @@
+{
+  "file": "datasets/rtj-2027-warehouse-robotics-pay-tiers-2027.json",
+  "title": "Warehouse Robotics Fleet Operator vs. Mechatronics Technician Pay (2027)",
+  "canonical": "https://robottraining.jobs/guides/warehouse-robotics-technician-vs-fleet-operator-pay",
+  "summary": {
+    "open_fleet_ops_roles": 261,
+    "median_usd_hr": 25
+  },
+  "tiers": [
+    {
+      "tier": "Floor Fleet Operator",
+      "pay_usd_hr": [
+        21,
+        27
+      ],
+      "employers": [
+        "Symbotic",
+        "Collaborative Robotics"
+      ]
+    },
+    {
+      "tier": "Site Robotics Technician",
+      "pay_usd_hr": [
+        28,
+        38
+      ],
+      "skills": [
+        "Multimeter",
+        "24V/480V safety",
+        "Linux"
+      ]
+    },
+    {
+      "tier": "Controls & PLC Specialist",
+      "pay_usd_hr": [
+        38,
+        48
+      ],
+      "skills": [
+        "PLC ladder logic",
+        "Vision calibration"
+      ]
+    },
+    {
+      "tier": "Field Service / Deployment Lead",
+      "annual_usd": [
+        95000,
+        150000
+      ],
+      "skills": [
+        "ROS 2",
+        "Linux",
+        "Site commissioning"
+      ]
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "published": "2026-12-13",
+  "publisher": "RobotTraining.jobs"
+}
