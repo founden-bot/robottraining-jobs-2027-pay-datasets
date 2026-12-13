@@ -1,0 +1,171 @@
+{
+  "identifier": "rtj-2027-guia-salarial-robos-pt",
+  "title": "Guia Salarial 2027: Ganhe Dinheiro Gravando Tarefas e Treinando Robôs no Brasil",
+  "subtitle": "Valores em dólar verificados diariamente, programas abertos para brasileiros e requisitos de equipamento para gravação de vídeo e dados de IA física.",
+  "publisher": "RobotTraining.jobs (O-mega Enterprise, Inc.)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measured_on": "2026-12-12",
+  "edition": "2027",
+  "language": "pt",
+  "summary": "Empresas internacionais de robótica e inteligência artificial contratam colaboradores no Brasil e em países de língua portuguesa para gravar tarefas domésticas com smartphone, revisar vídeos de direção, coletar dados em 360 graus e avaliar sistemas de IA. O RobotTraining.jobs monitora 170 empresas e atualiza diariamente 1,159 vagas reais com filtro por país.",
+  "kpis": [
+    {
+      "value": "$11-$35/hr",
+      "label": "Faixa remota em USD"
+    },
+    {
+      "value": "1,159",
+      "label": "Vagas abertas no portal"
+    },
+    {
+      "value": "131",
+      "label": "Vagas de vídeo em casa"
+    },
+    {
+      "value": "Grátis",
+      "label": "Zero taxa de cadastro"
+    }
+  ],
+  "columns": [
+    "Função / Programa",
+    "Faixa em USD",
+    "Elegibilidade",
+    "Equipamento",
+    "Pagamento"
+  ],
+  "rows": [
+    [
+      "Gravador(a) de Vídeos com Smartphone",
+      "$8-$20/hr",
+      "Brasil e LATAM",
+      "Smartphone com boa câmera",
+      "Em dólar (USD)"
+    ],
+    [
+      "Coletor de Vídeo 360 (Insta360 X5/X6)",
+      "$15-$30/hr",
+      "Global / Brasil",
+      "Câmera 360 ou smartphone",
+      "Por projeto / hora"
+    ],
+    [
+      "Especialista em Língua Portuguesa (IA)",
+      "$18-$35/hr",
+      "Brasil",
+      "Computador + internet",
+      "Por hora trabalhada"
+    ],
+    [
+      "Revisor de Vídeo / Dashcam (LATAM)",
+      "$12-$24/hr",
+      "Brasil e LATAM",
+      "Computador",
+      "Por hora / turno"
+    ],
+    [
+      "Gravação de Tela 3D e Edição (Hashlist)",
+      "$20-$55/hr",
+      "Global (profissionais)",
+      "PC + software 3D / vídeo",
+      "Por tarefa aprovada"
+    ]
+  ],
+  "live_links": [
+    {
+      "label": "Ver vagas abertas para gravar tarefas em casa (Brasil)",
+      "url": "https://robottraining.jobs/pt/ganhar-dinheiro-gravando-tarefas"
+    },
+    {
+      "label": "Guia completo: Como ganhar dinheiro treinando robôs",
+      "url": "https://robottraining.jobs/get-paid-to-train-ai"
+    },
+    {
+      "label": "Explorar todas as 1,159 vagas com filtro de país",
+      "url": "https://robottraining.jobs/"
+    },
+    {
+      "label": "Ranking de empresas que mais pagam por hora",
+      "url": "https://robottraining.jobs/highest-paying-platforms"
+    }
+  ],
+  "live_market_pay_by_work_type": [
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 22,
+      "platforms": 10,
+      "open_total": 78,
+      "unpriced": 55
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Data & Demonstration Collection",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 28,
+      "platforms": 10,
+      "open_total": 117,
+      "unpriced": 60
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 11,
+      "typical_low": 6,
+      "typical_high": 30,
+      "rate_samples": 11,
+      "platforms": 7,
+      "open_total": 131,
+      "unpriced": 114
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied-AI Data Annotation",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 75,
+      "rate_samples": 7,
+      "platforms": 5,
+      "open_total": 18,
+      "unpriced": 11
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 20,
+      "typical_high": 45,
+      "rate_samples": 39,
+      "platforms": 21,
+      "open_total": 263,
+      "unpriced": 170
+    },
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 45,
+      "rate_samples": 85,
+      "platforms": 22,
+      "open_total": 550,
+      "unpriced": 423
+    }
+  ]
+}
